@@ -30,3 +30,6 @@ ng extract-i18n --output-path src/locale
 <target>Fuseau horaire</target>
 ```
 ![image](https://github.com/FranklinMonro/Angular_internationalization_locale/assets/34055502/eeeca419-9e73-476b-8dca-a16ff7b4f7c7)
+
+> **_When there is a `pipe` Angular will handle the conversion_**
+![image](https://github.com/FranklinMonro/Angular_internationalization_locale/assets/34055502/3736d6e3-fc18-48e6-aa38-701da44b208d)
