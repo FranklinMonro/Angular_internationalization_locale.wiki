@@ -29,7 +29,7 @@ cd Api/
 ![image](https://github.com/FranklinMonro/Angular_internationalization_locale/assets/34055502/85ff59fc-3b81-41b6-a0c9-b19c1ea4ec19)
 > **_Run Updates And API_**
 ```bash
-npm run update dev
+npm run update
 ```
 ![image](https://github.com/FranklinMonro/Angular_internationalization_locale/assets/34055502/e0688f3b-0da3-4463-adb8-3beea1fc4993)
 > **_Run Only API_**
@@ -46,7 +46,7 @@ cd Web/
 ![image](https://github.com/FranklinMonro/Angular_internationalization_locale/assets/34055502/9e62c506-78e4-4151-8166-fda6d3b797f0)
 > **_Run Updates And API_**
 ```bash
-npm run update dev
+npm run update
 ```
 ![image](https://github.com/FranklinMonro/Angular_internationalization_locale/assets/34055502/2f28f1c7-e6bd-41c7-a329-fedbd5dcc7c3)
 > **_Run Only WEB_**
